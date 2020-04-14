@@ -6,4 +6,4 @@ Input your name and click "Test".
 This only works on google chrome.
 
 ### Test result
-[Results]
+[Results](Results)
